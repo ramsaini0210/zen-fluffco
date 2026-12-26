@@ -1,0 +1,2 @@
+const h=document.getElementById("hd"),f=()=>h.classList.toggle("on",scrollY>30);addEventListener("scroll",f,{passive:true});f();
+if("IntersectionObserver"in window){document.documentElement.classList.add("js");const o=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add("in");o.unobserve(x.target)}}),{rootMargin:"0px 0px 80px"});document.querySelectorAll(".rv").forEach(e=>o.observe(e))}

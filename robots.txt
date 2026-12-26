@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://zen-fluffco.onrender.com/sitemap.xml
